@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iOS Dock</string>
+    <string name="accessibility_desc">Detects when you are on the Home Screen so the iOS Dock only appears there and hides automatically inside apps.</string>
+</resources>
